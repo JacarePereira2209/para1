@@ -1,0 +1,50 @@
+Crie uma fase de boss inspirada na batalha contra o Souldozer, com gameplay no estilo arcade 2D bullet hell intenso.
+
+O jogador controla uma pequena nave/personagem que se move livremente pela tela (cima, baixo, esquerda, direita), desviando de grandes quantidades de projéteis enquanto ataca constantemente.
+
+Boss (Souldozer-like):
+Um chefe grande, ameaçador e levemente “glitchado”
+Fica na parte superior da tela, mas pode se mover lateralmente
+Visual agressivo, mecânico ou monstruoso (mistura de robô + criatura)
+Expressões exageradas (olhos brilhando, boca abrindo, partes se mexendo)
+Fases do Boss:
+
+Fase 1 (Pressão inicial):
+
+Dispara rajadas de projéteis lentos em padrões simples
+Ataques em linha reta e leque
+Introduz o jogador ao ritmo da batalha
+
+Fase 2 (Caos crescente):
+
+Padrões mais complexos (espiral, ondas, cruzados)
+Projéteis mais rápidos
+Começa a usar ataques vindos das laterais da tela
+Pequenos inimigos aparecem para distrair o jogador
+
+Fase 3 (Modo insano / Souldozer vibe):
+
+Tela quase cheia de projéteis (bullet hell pesado)
+Ataques imprevisíveis e combinados
+“Chuva” de tiros + lasers ou explosões simultâneas
+O boss pode usar ataques contínuos que forçam movimento constante
+Tipos de ataques:
+Espiral rotativa de balas
+Rajadas em cone
+Linhas cruzadas que fecham o espaço
+Projéteis que seguem levemente o jogador
+Explosões em área
+Ataques surpresa (telegráficos rápidos)
+Elementos visuais:
+Fundo caótico (dimensão digital, infernal ou glitch)
+Efeitos de distorção na tela
+Partículas intensas, flashes e explosões
+Sensação de sobrecarga visual proposital
+Mecânicas do jogador:
+Tiro contínuo automático
+Movimento preciso e rápido
+Possível habilidade especial (dash ou bomba que limpa a tela)
+Power-ups ocasionais durante a luta
+Objetivo da experiência:
+
+Criar uma batalha extremamente intensa, caótica e desafiadora, onde o jogador depende de reflexos rápidos, leitura de padrões e movimentação constante — transmitindo a sensação de “sobrevivência no limite”, igual à luta contra o Souldozer.
